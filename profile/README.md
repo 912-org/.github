@@ -2,7 +2,9 @@
 
 
 ## 팀 소개
-<img src="https://github.com/user-attachments/assets/64865fd2-c8bd-49e7-9fb6-5acfbf3476a6" width="400" />
+<!-- <img src="https://github.com/user-attachments/assets/64865fd2-c8bd-49e7-9fb6-5acfbf3476a6" width="400" /> -->
+![20251111_912단체사진](https://github.com/user-attachments/assets/340aa072-b330-4ab2-bb5b-48d4f7b54855)
+
 
 **912Communication**은 커뮤니케이션 기술과 솔루션을 개발하여 세상을 더 연결된 곳으로 만드는 것을 목표로 하는 팀입니다. 우리는 최신 기술을 활용하여 혁신적인 프로젝트를 수행하며, 다양한 분야의 전문가들이 모여 협력하고 있습니다.
 
@@ -21,7 +23,7 @@
 |--------------|-----------------|---------------------------------------------------|
 | 황규빈       | 백엔드 개발자         | [Gyuuub](https://github.com/Gyuub)     |
 | 김명섭       | 프론트 개발자         | [kms99](https://github.com/kms99)     |
-| 김용민       | AI 연구원         |      |
+| 김용민       | AI 연구원         | [yongmin96](https://github.com/yongmin96) |
 | 오경석       | AI 연구원         | [kyungseok97](https://github.com/kyungseok97)     |
 
 ## 연락처
