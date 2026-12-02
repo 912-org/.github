@@ -53,11 +53,11 @@ We select the technology stack based on each project's requirements.
 
 | Name | Role | GitHub |
 | :--- | :--- | :--- |
-| 윤정원 | CEO & Creative Director | — |
-| 황규빈 | Backend Developer | — |
-| 김명섭 | Frontend Developer | [@kms99](https://github.com/kms99) |
-| 김용민 | AI Researcher | [@yongmin96](https://github.com/yongmin96) |
-| 오경석 | AI Researcher | [@kyungseok97](https://github.com/kyungseok97) |
+| Jeongwon Yoon | CEO & Creative Director | — |
+| Gyubin Hwang | Backend Developer | — |
+| Myungsub Kim | Frontend Developer | [@kms99](https://github.com/kms99) |
+| Yongmin Kim | AI Researcher | [@yongmin96](https://github.com/yongmin96) |
+| Kyongsuk Oh | AI Researcher | [@kyungseok97](https://github.com/kyungseok97) |
 
 ## 한국어 소개
 
