@@ -1,38 +1,66 @@
-# 912Communication
+<div align="center">
 
+<img src="https://github.com/user-attachments/assets/340aa072-b330-4ab2-bb5b-48d4f7b54855" width="600" alt="912 Communication Team" />
 
-## 팀 소개
-<!-- <img src="https://github.com/user-attachments/assets/64865fd2-c8bd-49e7-9fb6-5acfbf3476a6" width="400" /> -->
-<img src="https://github.com/user-attachments/assets/340aa072-b330-4ab2-bb5b-48d4f7b54855" width="600" />
+# 912 Communication
 
-**912Communication**은 커뮤니케이션 기술과 솔루션을 개발하여 세상을 더 연결된 곳으로 만드는 것을 목표로 하는 팀입니다. 우리는 최신 기술을 활용하여 혁신적인 프로젝트를 수행하며, 다양한 분야의 전문가들이 모여 협력하고 있습니다.
+**Web Design · Custom Software Development · AI Integration**
 
-## 목차
+From planning and design to development — one in-house team based in South Korea.
 
-- [912Communication](#912communication)
-  - [팀 소개](#팀-소개)
-  - [목차](#목차)
-  - [팀 구성원](#팀-구성원)
-  - [프로젝트](#프로젝트)
-  - [연락처](#연락처)
+[Website](https://9-1-2.com) · [MUTARI](https://mutari-ai.com)
 
-## 팀 구성원
+</div>
 
-| 이름         | 역할            | GitHub                                            |
-|--------------|-----------------|---------------------------------------------------|
-| 황규빈       | 백엔드 개발자         | [Gyuuub](https://github.com/Gyuub)     |
-| 김명섭       | 프론트 개발자         | [kms99](https://github.com/kms99)     |
-| 김용민       | AI 연구원         | [yongmin96](https://github.com/yongmin96) |
-| 오경석       | AI 연구원         | [kyungseok97](https://github.com/kyungseok97)     |
+---
 
-## 연락처
+## About Us
 
-912Communication 팀에 대한 문의는 다음 연락처로 연락해주세요:
+912 Communication Inc. is a design and technology company founded in 2023.
 
-- 회사 홈페이지 : [바로가기](https://9-1-2.com/)
-- 이메일: info@9-1-2.com
-- 소셜 미디어:
-  - [Youtube](https://www.youtube.com/channel/UCwLq97QhjdEqTM5VbQy6Acg)
-  - [Instagram](https://www.instagram.com/912communication/)
-  - [Linkedin](https://www.linkedin.com/company/912comm/posts/?feedView=all)
-  - [Facebook](https://www.facebook.com/912comm?locale=ko_KR)
+We combine creative direction, design, and in-house software development to help businesses build and maintain websites, custom web applications, and AI-powered solutions.
+
+## What We Build
+
+- 🌐 **Websites** — Corporate and B2B websites, Korean–English bilingual websites, redesigns and redevelopment
+- 🧩 **Custom Software** — Web applications, business operations systems, admin dashboards and management platforms
+- 🤖 **AI Solutions** — AI chatbots and AI integration for existing services
+- 🔗 **System Integration** — API and database integration
+
+## Our Product
+
+### MUTARI — AI Voice Privacy Software
+
+MUTARI is our own AI-powered software for real-time voice privacy. It detects sensitive segments in speech and generates protected audio before the data reaches recording, transcription, analytics, or AI systems.
+
+Designed for contact centers, AI voice agents, and content creators.
+
+Developed in-house by 912 Communication.
+
+## Technology Stack
+
+| Area | Stack |
+| :--- | :--- |
+| Design | ![Figma](https://img.shields.io/badge/Figma-1F2328?style=flat-square&logo=figma&logoColor=F24E1E) ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-1F2328?style=flat-square) ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-1F2328?style=flat-square) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-1F2328?style=flat-square) |
+| Frontend | ![React](https://img.shields.io/badge/React-1F2328?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1F2328?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F2328?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1F2328?style=flat-square&logo=tailwindcss&logoColor=06B6D4) |
+| Backend | ![Java](https://img.shields.io/badge/Java-1F2328?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1F2328?style=flat-square&logo=springboot&logoColor=6DB33F) ![Python](https://img.shields.io/badge/Python-1F2328?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-1F2328?style=flat-square&logo=fastapi&logoColor=009688) |
+| Databases & Caching | ![MySQL](https://img.shields.io/badge/MySQL-1F2328?style=flat-square&logo=mysql&logoColor=4479A1) ![MariaDB](https://img.shields.io/badge/MariaDB-1F2328?style=flat-square&logo=mariadb&logoColor=C0765A) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-1F2328?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-1F2328?style=flat-square&logo=redis&logoColor=DC382D) |
+| Build & Deployment | ![Gradle](https://img.shields.io/badge/Gradle-1F2328?style=flat-square&logo=gradle&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-1F2328?style=flat-square&logo=jenkins&logoColor=D24939) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1F2328?style=flat-square&logo=docker&logoColor=2496ED) |
+
+We select the technology stack based on each project's requirements.
+
+## Team
+
+| Name | Role | GitHub |
+| :--- | :--- | :--- |
+| 윤정원 | CEO & Creative Director | — |
+| 황규빈 | Backend Developer | — |
+| 김명섭 | Frontend Developer | [@kms99](https://github.com/kms99) |
+| 김용민 | AI Researcher | [@yongmin96](https://github.com/yongmin96) |
+| 오경석 | AI Researcher | [@kyungseok97](https://github.com/kyungseok97) |
+
+## 한국어 소개
+
+912 Communication은 2023년에 설립된 디자인·기술 회사입니다. 기획과 디자인부터 소프트웨어 개발, 서비스 출시 및 유지보수까지 사내 인력이 직접 수행합니다.
+
+국·영문 기업 웹사이트, 맞춤형 웹 애플리케이션, 관리자 시스템, 업무 운영 솔루션, AI 챗봇 및 AI 시스템 연동 서비스를 제공합니다. 자체 제품으로 음성 속 민감 정보를 실시간으로 보호하는 AI 소프트웨어 MUTARI를 개발했습니다.
